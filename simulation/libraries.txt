@@ -1,0 +1,9 @@
+# Wokwi Library Manager file
+# One library per line, format: LibraryName or LibraryName@version
+# This project uses only Servo.h, which is built into the Arduino core
+# and does NOT need to be listed here.
+#
+# Example (only if you add external libraries later):
+# Adafruit SSD1306
+# Adafruit GFX Library
+# DHT sensor library
